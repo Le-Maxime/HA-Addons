@@ -25,6 +25,20 @@
 
 
 
+
+## v16.dev.d6e719a
+
+Updated Twitch Drops Miner to v16.dev.d6e719a
+
+Reference commit: https://github.com/fireph/TwitchDropsMiner/commit/d6e719abfca45b44f8d2ec5fbffc6e282073f9a9
+
+Docker image at: https://hub.docker.com/r/dungfu/twitch-drops-miner
+
+### Changelog
+
+- fireph/TwitchDropsMiner@3548b67f8c47f1616c5d58ce479178e3c3d8aff6: Add missing Hungarian translations
+- fireph/TwitchDropsMiner@d6e719abfca45b44f8d2ec5fbffc6e282073f9a9: Merge remote-tracking branch 'upstream/master' into webui
+
 ## v16.dev.213a9e4
 
 Updated Twitch Drops Miner to v16.dev.213a9e4
@@ -380,6 +394,20 @@ Docker image at: https://hub.docker.com/r/dungfu/twitch-drops-miner
 
 
 
+
+
+## v16.dev.d6e719a
+
+Updated Twitch Drops Miner to v16.dev.d6e719a
+
+Reference commit: https://github.com/fireph/TwitchDropsMiner/commit/d6e719abfca45b44f8d2ec5fbffc6e282073f9a9
+
+Docker image at: https://hub.docker.com/r/dungfu/twitch-drops-miner
+
+### Changelog
+
+- fireph/TwitchDropsMiner@3548b67f8c47f1616c5d58ce479178e3c3d8aff6: Add missing Hungarian translations
+- fireph/TwitchDropsMiner@d6e719abfca45b44f8d2ec5fbffc6e282073f9a9: Merge remote-tracking branch 'upstream/master' into webui
 
 ## v16.dev.213a9e4
 
